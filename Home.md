@@ -33,4 +33,13 @@ edit file /etc/kbd/config
 - BLANK_DPMS=off
 - POWERDOWN_TIME=0
 
+sudo nano /etc/lightdm/lightdm.conf
+
+Add the following lines to the [SeatDefaults] section:
+
+
+# don't sleep the screen
+xserver-command=X -s 0 dpms
+
+
 
