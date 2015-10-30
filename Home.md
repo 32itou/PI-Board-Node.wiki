@@ -41,5 +41,8 @@ Add the following lines to the [SeatDefaults] section:
 # don't sleep the screen
 xserver-command=X -s 0 dpms
 
+Display
+==
 
+http://forums.pimoroni.com/t/official-7-raspberry-pi-touch-screen-faq/959
 
