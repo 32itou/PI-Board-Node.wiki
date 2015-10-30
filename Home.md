@@ -46,3 +46,7 @@ Display
 
 http://forums.pimoroni.com/t/official-7-raspberry-pi-touch-screen-faq/959
 
+Idea
+===
+javaFX
+https://wiki.openjdk.java.net/display/OpenJFX/OpenJFX+on+the+Raspberry+Pi
